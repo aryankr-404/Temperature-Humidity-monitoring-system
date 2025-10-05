@@ -1,0 +1,6 @@
+C:\Program Files (x86)\Cypress\PSoC Creator\4.4\PSoC Creator\psoc\content\default\CyAnnotationLibrary\CyAnnotationLibrary.cylib\CyAnnotationLibrary.cyprj|f0d29497-dd3b-4a4b-93b5-19c1c1254da0
+C:\Users\aryan\Documents\PSoC Creator\4.4\Downloads ( 4.4).cylib\Downloads ( 4.4).cyprj|e1390c9b-ad7a-425e-9cfd-0e892d125dac
+C:\Program Files (x86)\Cypress\PSoC Creator\4.4\PSoC Creator\psoc\content\cycomponentlibraryupdates\CyComponentLibraryUpdates.cylib\CyComponentLibraryUpdates.cyprj|9086b1f5-62cf-4bed-84fa-c61cbdc80693
+C:\Program Files (x86)\Cypress\PSoC Creator\4.4\PSoC Creator\psoc\content\cycomponentlibrary\CyComponentLibrary.cylib\CyComponentLibrary.cyprj|6219646d-ebf9-4390-9bbe-31c71a9ffd5f
+C:\Program Files (x86)\Cypress\PSoC Creator\4.4\PSoC Creator\psoc\content\cyprimitives\CyPrimitives.cylib\CyPrimitives.cyprj|80235810-a410-40d4-b6c8-2ed945ac7e36
+E:\Embeded System Lab\CY8CKIT-050 Projects\Lab_8\Workspace08\Design01.cydsn\Design01.cyprj|366c935b-e240-4c58-a7bf-0278c6202d6a
