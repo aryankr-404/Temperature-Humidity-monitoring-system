@@ -1,0 +1,4 @@
+        *.c linguist-vendored
+        *.s linguist-vendored
+        *.inc linguist-vendored
+        *.pwn linguist-vendored
